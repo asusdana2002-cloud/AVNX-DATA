@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Services — AVNX Digital</title>
+<meta name="description" content="Professional web development, digital marketing, SEO, branding, and social media services. AVNX Digital helps Sri Lankan businesses outperform competitors online."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'"/>
+<noscript><link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/></noscript>
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+:root{--black:#000000;--black-2:#0a0a0a;--text:#888888;--white:#ffffff;--orange:#ff5c2b;--orange-2:#ff7a52;--orange-3:#ff9e7a;--glow-sm:0 0 20px rgba(255,92,43,0.2);--glow-md:0 0 40px rgba(255,92,43,0.25),0 0 80px rgba(255,92,43,0.08);--font-head:'Unbounded',sans-serif;--font-body:'Plus Jakarta Sans',sans-serif;}
+::-webkit-scrollbar{width:3px;}::-webkit-scrollbar-track{background:#000;}::-webkit-scrollbar-thumb{background:rgba(255,92,43,0.4);border-radius:2px;}::-webkit-scrollbar-thumb:hover{background:rgba(255,92,43,0.7);}
+html{scroll-behavior:smooth;}
+body{background:#000;color:var(--text);font-family:var(--font-body);font-size:16px;line-height:1.6;overflow-x:hidden;cursor:none;}
+#bg-blobs{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;}
+#bg-blobs::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 20% 50%,rgba(255,92,43,0.07) 0%,transparent 60%),radial-gradient(ellipse at 80% 20%,rgba(255,92,43,0.05) 0%,transparent 60%),radial-gradient(ellipse at 50% 85%,rgba(255,92,43,0.04) 0%,transparent 60%);animation:blobPulse 8s ease-in-out infinite alternate;}
+@keyframes blobPulse{0%{opacity:0.6;}100%{opacity:1;}}
+#cursor-dot{position:fixed;width:8px;height:8px;background:var(--orange);border-radius:50%;pointer-events:none;z-index:99999;transform:translate(-50%,-50%);transition:width .2s,height .2s;box-shadow:0 0 10px rgba(255,92,43,0.8),0 0 20px rgba(255,92,43,0.4);}
+#cursor-ring{position:fixed;width:36px;height:36px;border:1.5px solid var(--orange);border-radius:50%;pointer-events:none;z-index:99998;transform:translate(-50%,-50%);transition:left .12s ease,top .12s ease,width .2s,height .2s,opacity .2s;opacity:0.4;box-shadow:0 0 12px rgba(255,92,43,0.3);}
+a,button{cursor:none;}
+#grain{position:fixed;inset:0;z-index:9999;pointer-events:none;opacity:0.025;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");background-size:200px 200px;}
+body{background:#000;}
+#page-content{opacity:1;}
+@keyframes pulseGlow{0%,100%{opacity:0.35;}50%{opacity:1;}}
+@keyframes shimmerText{0%{background-position:0% 50%;}100%{background-position:200% 50%;}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(30px);}to{opacity:1;transform:translateY(0);}}
+@keyframes gridScroll{from{background-position:0 0;}to{background-position:0 72px;}}
+@keyframes blobOrb1{0%{border-radius:60% 40% 30% 70%/60% 30% 70% 40%;transform:translate(0,0) scale(1);}30%{border-radius:30% 70% 70% 30%/30% 60% 40% 70%;transform:translate(45px,-35px) scale(1.07);}65%{border-radius:50% 50% 20% 80%/25% 80% 20% 75%;transform:translate(-25px,55px) scale(0.93);}100%{border-radius:40% 60% 70% 30%/40% 70% 30% 60%;transform:translate(22px,-18px) scale(1.03);}}
+@keyframes blobOrb2{0%{border-radius:40% 60% 70% 30%/50% 60% 40% 50%;transform:translate(0,0) scale(1);}40%{border-radius:70% 30% 30% 70%/60% 40% 60% 40%;transform:translate(-35px,45px) scale(1.09);}70%{border-radius:30% 70% 60% 40%/40% 60% 40% 60%;transform:translate(25px,-22px) scale(0.95);}100%{border-radius:60% 40% 40% 60%/30% 70% 70% 30%;transform:translate(-12px,32px) scale(1.04);}}
+@keyframes blobOrb3{0%{border-radius:70% 30% 50% 50%/30% 70% 30% 70%;transform:translate(0,0) scale(1);}35%{border-radius:40% 60% 30% 70%/60% 40% 70% 30%;transform:translate(-45px,-28px) scale(1.06);}70%{border-radius:60% 40% 70% 30%/40% 60% 30% 70%;transform:translate(35px,40px) scale(0.97);}100%{border-radius:30% 70% 40% 60%/70% 30% 60% 40%;transform:translate(-18px,-12px) scale(1.02);}}
+nav{position:fixed;top:0;left:0;right:0;z-index:1000;display:flex;align-items:center;justify-content:space-between;padding:0 5%;height:72px;background:rgba(0,0,0,0.8);backdrop-filter:blur(24px);border-bottom:1px solid rgba(255,92,43,0.1);transition:background .3s,box-shadow .3s;}
+nav.scrolled{box-shadow:0 4px 30px rgba(255,92,43,0.08);}
+.nav-logo{font-family:var(--font-head);font-weight:800;font-size:1rem;color:var(--white);letter-spacing:-.02em;text-decoration:none;}
+.nav-logo span{background:linear-gradient(135deg,var(--orange),var(--orange-2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+.nav-links{display:flex;align-items:center;gap:2.2rem;}
+.nav-links a{font-family:var(--font-body);font-size:.85rem;font-weight:500;color:var(--text);text-decoration:none;letter-spacing:.02em;transition:color .2s,text-shadow .2s;}
+.nav-links a:hover{color:var(--white);text-shadow:0 0 20px rgba(255,92,43,0.5);}
+.nav-links a.active{color:var(--orange);text-shadow:0 0 20px rgba(255,92,43,0.4);}
+.nav-cta{background:linear-gradient(135deg,var(--orange),#e04a1f) !important;color:#000 !important;padding:.55rem 1.4rem;border-radius:4px;font-weight:700 !important;font-size:.82rem !important;letter-spacing:.03em;transition:box-shadow .2s,transform .2s !important;box-shadow:0 0 20px rgba(255,92,43,0.3);}
+.nav-cta:hover{box-shadow:0 0 30px rgba(255,92,43,0.5),0 0 60px rgba(255,92,43,0.2) !important;transform:translateY(-2px) !important;color:#000 !important;}
+.hamburger{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:none;padding:4px;}
+.hamburger span{display:block;width:24px;height:1.5px;background:var(--white);transition:.3s;}
+.mobile-menu{display:none;position:fixed;inset:0;top:72px;background:rgba(0,0,0,0.97);z-index:999;flex-direction:column;align-items:center;justify-content:center;gap:2.5rem;backdrop-filter:blur(20px);}
+.mobile-menu.open{display:flex;}
+.mobile-menu a{font-family:var(--font-head);font-size:1.5rem;color:var(--white);text-decoration:none;font-weight:600;transition:color .2s;}
+.mobile-menu a:hover,.mobile-menu a.active{color:var(--orange);}
+section{padding:120px 5%;position:relative;z-index:1;}
+.alt-bg{background:var(--black-2);}
+.container{max-width:1200px;margin:0 auto;}
+.label{display:inline-flex;align-items:center;gap:.5rem;font-family:var(--font-body);font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--orange);margin-bottom:1.5rem;text-shadow:0 0 20px rgba(255,92,43,0.4);}
+.label::before{content:'';display:block;width:20px;height:1px;background:var(--orange);box-shadow:0 0 8px rgba(255,92,43,0.6);}
+h1,h2,h3{font-family:var(--font-head);color:var(--white);line-height:1.08;}
+.btn-orange{display:inline-flex;align-items:center;gap:.6rem;background:linear-gradient(135deg,var(--orange),#e04a1f);color:#000;font-family:var(--font-body);font-size:.9rem;font-weight:700;padding:.9rem 2rem;border-radius:4px;text-decoration:none;border:none;transition:box-shadow .25s,transform .2s;letter-spacing:.02em;box-shadow:0 0 25px rgba(255,92,43,0.35);position:relative;overflow:hidden;}
+.btn-orange:hover{box-shadow:0 0 40px rgba(255,92,43,0.5),0 0 80px rgba(255,92,43,0.2);transform:translateY(-3px);}
+.btn-outline{display:inline-flex;align-items:center;gap:.6rem;background:transparent;color:var(--white);font-family:var(--font-body);font-size:.9rem;font-weight:600;padding:.9rem 2rem;border-radius:4px;text-decoration:none;border:1px solid rgba(255,255,255,0.12);transition:border-color .2s,transform .2s,box-shadow .2s;}
+.btn-outline:hover{border-color:rgba(255,92,43,0.5);transform:translateY(-3px);box-shadow:0 0 20px rgba(255,92,43,0.15);}
+.section-header{max-width:700px;}
+.section-header.centered{max-width:700px;margin:0 auto;text-align:center;}
+.section-header h2{font-family:var(--font-head);font-size:clamp(2rem,4vw,3.2rem);font-weight:800;letter-spacing:-.03em;margin-bottom:1rem;line-height:1.05;}
+.section-header p{font-size:1rem;color:var(--text);line-height:1.7;}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s ease;}
+.reveal.visible{opacity:1;transform:translateY(0);}
+.cta-section{background:var(--black-2);padding:100px 5%;text-align:center;border-top:1px solid rgba(255,92,43,0.1);border-bottom:1px solid rgba(255,92,43,0.1);position:relative;z-index:1;overflow:hidden;}
+.cta-section::before{content:'';position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 50%,rgba(255,92,43,0.06) 0%,transparent 70%);animation:pulseGlow 4s ease-in-out infinite;}
+.cta-section h2{font-family:var(--font-head);font-size:clamp(2rem,5vw,4rem);font-weight:900;color:var(--white);letter-spacing:-.03em;margin-bottom:1.5rem;line-height:1.05;position:relative;}
+.cta-section h2 span{background:linear-gradient(135deg,var(--orange),var(--orange-2),var(--orange-3));background-size:200% auto;-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;animation:shimmerText 4s linear infinite;filter:drop-shadow(0 0 25px rgba(255,92,43,0.4));}
+.cta-section p{font-size:1rem;color:var(--text);max-width:500px;margin:0 auto 3rem;position:relative;}
+.cta-btns{display:flex;flex-wrap:wrap;justify-content:center;gap:1rem;margin-bottom:3rem;position:relative;}
+.trust-pills{display:flex;flex-wrap:wrap;justify-content:center;gap:.75rem;position:relative;}
+.pill{font-size:.72rem;font-weight:600;letter-spacing:.06em;border:1px solid rgba(255,92,43,0.15);color:var(--text);padding:.4rem 1rem;border-radius:20px;display:flex;align-items:center;gap:.4rem;background:rgba(255,92,43,0.04);}
+.pill::before{content:'✓';color:var(--orange);}
+footer{background:#000;border-top:1px solid rgba(255,92,43,0.08);padding:80px 5% 40px;position:relative;z-index:1;}
+.footer-top{display:grid;grid-template-columns:1.8fr 1fr 1fr 1fr;gap:4rem;margin-bottom:4rem;}
+.footer-brand .logo{font-family:var(--font-head);font-size:1rem;font-weight:800;color:var(--white);letter-spacing:-.02em;margin-bottom:1rem;display:block;text-decoration:none;}
+.footer-brand .logo span{background:linear-gradient(135deg,var(--orange),var(--orange-2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+.footer-brand p{font-size:.85rem;color:var(--text);line-height:1.7;max-width:280px;margin-bottom:1.5rem;}
+.social-links{display:flex;gap:.75rem;}
+.social-link{width:38px;height:38px;border:1px solid rgba(255,92,43,0.12);border-radius:4px;display:flex;align-items:center;justify-content:center;background:rgba(255,92,43,0.03);transition:border-color .2s,background .2s,box-shadow .2s;text-decoration:none;}
+.social-link:hover{border-color:rgba(255,92,43,0.35);background:rgba(255,92,43,0.07);box-shadow:0 0 15px rgba(255,92,43,0.2);}
+.social-link svg{width:16px;height:16px;stroke:var(--text);fill:none;stroke-width:1.5;transition:stroke .2s;}
+.social-link:hover svg{stroke:var(--orange);}
+.footer-col h4{font-family:var(--font-head);font-size:.75rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--white);margin-bottom:1.5rem;}
+.footer-col ul{list-style:none;display:flex;flex-direction:column;gap:.8rem;}
+.footer-col ul a{font-size:.85rem;color:var(--text);text-decoration:none;transition:color .2s;}
+.footer-col ul a:hover{color:var(--orange);}
+.footer-bottom{border-top:1px solid rgba(255,92,43,0.08);padding-top:2rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;}
+.footer-bottom p{font-size:.78rem;color:var(--text);}
+.footer-bottom a{color:var(--orange);text-decoration:none;}
+#grid-layer{position:fixed;inset:0;z-index:0;pointer-events:none;background-image:linear-gradient(rgba(255,92,43,0.055) 1px,transparent 1px),linear-gradient(90deg,rgba(255,92,43,0.055) 1px,transparent 1px);background-size:72px 72px;animation:gridScroll 9s linear infinite;mask-image:radial-gradient(ellipse 130% 130% at 50% 40%,black 20%,rgba(0,0,0,0.5) 55%,transparent 80%);-webkit-mask-image:radial-gradient(ellipse 130% 130% at 50% 40%,black 20%,rgba(0,0,0,0.5) 55%,transparent 80%);}
+.blob-orb{position:fixed;pointer-events:none;filter:blur(100px);will-change:transform,border-radius;}
+.blob-orb-1{width:720px;height:720px;top:-280px;left:-220px;background:radial-gradient(circle at 38% 42%,rgba(255,92,43,0.22) 0%,rgba(255,92,43,0.10) 40%,transparent 68%);border-radius:60% 40% 30% 70%/60% 30% 70% 40%;z-index:0;animation:blobOrb1 20s ease-in-out infinite alternate;}
+.blob-orb-2{width:580px;height:580px;top:28%;right:-200px;background:radial-gradient(circle at 60% 38%,rgba(255,122,82,0.18) 0%,rgba(255,92,43,0.08) 45%,transparent 70%);border-radius:40% 60% 70% 30%/50% 60% 40% 50%;z-index:0;animation:blobOrb2 25s ease-in-out infinite alternate;}
+.blob-orb-3{width:460px;height:460px;bottom:8%;left:28%;background:radial-gradient(circle at 50% 58%,rgba(255,92,43,0.14) 0%,rgba(255,92,43,0.05) 48%,transparent 70%);border-radius:70% 30% 50% 50%/30% 70% 30% 70%;z-index:0;animation:blobOrb3 17s ease-in-out infinite alternate;}
+#fx-canvas{position:fixed;inset:0;z-index:1;pointer-events:none;display:block;}
+#mouse-spotlight{position:fixed;inset:0;z-index:2;pointer-events:none;}
+
+/* PAGE HERO */
+.page-hero{padding:180px 5% 100px;position:relative;z-index:1;text-align:center;}
+.page-hero-inner{max-width:860px;margin:0 auto;}
+.page-hero h1{font-family:var(--font-head);font-size:clamp(2.4rem,6vw,5rem);font-weight:800;color:var(--white);letter-spacing:-.03em;line-height:1.05;margin-bottom:1.5rem;opacity:0;animation:fadeUp .9s .2s cubic-bezier(.16,1,.3,1) forwards;}
+.page-hero h1 .accent{background:linear-gradient(135deg,#ffffff 0%,#ffcfb8 30%,var(--orange-2) 65%,var(--orange) 100%);background-size:200% auto;-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;animation:shimmerText 4s linear infinite;filter:drop-shadow(0 0 40px rgba(255,92,43,0.8));}
+.page-hero p{font-size:1.05rem;color:var(--text);max-width:680px;margin:0 auto;line-height:1.75;opacity:0;animation:fadeUp .8s .7s ease forwards;}
+
+/* SERVICES DETAIL GRID */
+.svc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;margin-top:4rem;}
+.svc-card{background:rgba(17,17,17,0.6);backdrop-filter:blur(20px);border:1px solid rgba(255,92,43,0.1);border-radius:2px;padding:2.5rem 2rem;position:relative;overflow:hidden;transition:border-color .3s,transform .3s,box-shadow .3s;}
+.svc-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--orange),transparent);transform:scaleX(0);transform-origin:left;transition:transform .5s ease;}
+.svc-card:hover::before{transform:scaleX(1);}
+.svc-card:hover{border-color:rgba(255,92,43,0.25);transform:translateY(-6px);box-shadow:var(--glow-sm);}
+.svc-tag{display:inline-block;font-size:.65rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#000;background:var(--orange);padding:.25rem .8rem;border-radius:2px;margin-bottom:1.5rem;}
+.svc-title{font-family:var(--font-head);font-size:1.05rem;font-weight:700;color:var(--white);margin-bottom:.5rem;letter-spacing:-.01em;}
+.svc-subtitle{font-size:.82rem;color:var(--orange);margin-bottom:1rem;font-weight:600;}
+.svc-desc{font-size:.85rem;color:var(--text);line-height:1.75;}
+
+/* FRUSTRATION SECTION */
+.frustrated-headline{font-family:var(--font-head);font-size:clamp(1.8rem,4vw,3rem);font-weight:800;color:var(--white);letter-spacing:-.02em;margin-bottom:3rem;line-height:1.1;}
+.frustrated-headline span{background:linear-gradient(135deg,var(--orange),var(--orange-2));background-size:200% auto;-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;animation:shimmerText 4s linear infinite;}
+.pain-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;}
+.pain-card{background:rgba(17,17,17,0.6);border:1px solid rgba(255,92,43,0.08);border-left:3px solid var(--orange);padding:2rem 2rem 2rem 1.75rem;border-radius:2px;transition:transform .3s,box-shadow .3s,border-color .3s;}
+.pain-card:hover{transform:translateY(-4px);box-shadow:var(--glow-sm);border-color:rgba(255,92,43,0.2);}
+.pain-icon{width:40px;height:40px;border:1px solid rgba(255,92,43,0.18);border-radius:4px;display:flex;align-items:center;justify-content:center;background:rgba(255,92,43,0.05);margin-bottom:1rem;}
+.pain-icon svg{width:20px;height:20px;stroke:var(--orange);fill:none;stroke-width:1.5;}
+.pain-card p{font-size:.95rem;color:var(--text);line-height:1.65;font-weight:500;}
+
+/* PRICING */
+.pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:4rem;align-items:start;}
+.pricing-card{background:rgba(17,17,17,0.6);backdrop-filter:blur(20px);border:1px solid rgba(255,92,43,0.1);padding:3rem 2.5rem;border-radius:2px;position:relative;transition:transform .3s,box-shadow .3s,border-color .3s;}
+.pricing-card:hover{transform:translateY(-6px);box-shadow:var(--glow-sm);}
+.pricing-card.popular{border-color:rgba(255,92,43,0.4);box-shadow:var(--glow-md);}
+.popular-badge{position:absolute;top:-1px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,var(--orange),#e04a1f);color:#000;font-size:.68rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:.35rem 1.2rem;white-space:nowrap;box-shadow:0 0 20px rgba(255,92,43,0.5);}
+.pricing-plan{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--text);margin-bottom:1rem;}
+.pricing-price{font-family:var(--font-head);font-size:2.2rem;font-weight:900;letter-spacing:-.03em;margin-bottom:2rem;line-height:1;background:linear-gradient(135deg,var(--white),rgba(255,255,255,0.8));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+.pricing-price span{font-size:1rem;-webkit-text-fill-color:var(--text);font-weight:400;letter-spacing:0;}
+.pricing-features{list-style:none;margin-bottom:2.5rem;display:flex;flex-direction:column;gap:.75rem;}
+.pricing-features li{display:flex;align-items:flex-start;gap:.75rem;font-size:.85rem;color:var(--text);line-height:1.5;}
+.pricing-features li::before{content:'✓';color:var(--orange);font-weight:700;font-size:.9rem;flex-shrink:0;margin-top:.05rem;text-shadow:0 0 8px rgba(255,92,43,0.5);}
+.btn-pricing{display:block;text-align:center;padding:.9rem;border-radius:4px;font-family:var(--font-body);font-size:.88rem;font-weight:700;text-decoration:none;transition:.25s;letter-spacing:.02em;}
+.btn-pricing-orange{background:linear-gradient(135deg,var(--orange),#e04a1f);color:#000;box-shadow:0 0 25px rgba(255,92,43,0.35);}
+.btn-pricing-orange:hover{box-shadow:0 0 40px rgba(255,92,43,0.5),0 0 80px rgba(255,92,43,0.15);}
+.btn-pricing-outline{border:1px solid rgba(255,255,255,0.12);color:var(--white);}
+.btn-pricing-outline:hover{border-color:rgba(255,92,43,0.4);box-shadow:0 0 15px rgba(255,92,43,0.1);}
+
+/* FAQ */
+.faq-list{max-width:780px;margin:4rem auto 0;}
+.faq-item{border-bottom:1px solid rgba(255,92,43,0.08);}
+.faq-q{display:flex;align-items:center;justify-content:space-between;padding:1.8rem 0;cursor:none;font-family:var(--font-body);font-size:1rem;font-weight:600;color:var(--white);transition:color .2s;}
+.faq-q:hover{color:var(--orange);}
+.faq-icon{width:28px;height:28px;border:1px solid rgba(255,92,43,0.2);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:1rem;color:var(--text);transition:all .3s;}
+.faq-item.open .faq-icon{border-color:var(--orange);color:var(--orange);transform:rotate(45deg);box-shadow:0 0 15px rgba(255,92,43,0.3);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease,padding .3s;font-size:.9rem;color:var(--text);line-height:1.75;}
+.faq-item.open .faq-a{max-height:300px;padding-bottom:1.8rem;}
+
+@media(max-width:1080px){.svc-grid{grid-template-columns:1fr;}.pricing-grid{grid-template-columns:1fr;}.pain-grid{grid-template-columns:1fr;}.footer-top{grid-template-columns:1fr 1fr;gap:2.5rem;}}
+@media(max-width:640px){nav{padding:0 6%;}.nav-links{display:none;}.hamburger{display:flex;}section{padding:80px 6%;}.page-hero{padding:130px 6% 70px;}.footer-top{grid-template-columns:1fr;gap:2rem;}.footer-bottom{flex-direction:column;text-align:center;}.cta-btns{flex-direction:column;align-items:center;}.btn-orange,.btn-outline{width:100%;justify-content:center;}.cta-section{padding:70px 6%;}.cta-section h2{font-size:clamp(1.7rem,6vw,2.6rem);}footer{padding:60px 6% 30px;}.section-header,.section-header.centered{max-width:100%;}.footer-brand p{max-width:100%;}.faq-q{font-size:.88rem;padding:1.4rem 0;}.faq-item.open .faq-a{max-height:400px;}.popular-badge{font-size:.6rem;padding:.3rem .9rem;}.pricing-card{padding:2rem 1.5rem;}.pricing-card.popular{padding-top:3rem;}.svc-card{padding:2rem 1.5rem;}.pain-card{padding:1.5rem 1.25rem;}.frustrated-headline{font-size:clamp(1.5rem,5vw,2.2rem);}}
+body{opacity:1;}
+</style>
+</head>
+<body>
+
+<div id="bg-blobs"></div>
+<div id="grid-layer"></div>
+<div class="blob-orb blob-orb-1"></div>
+<div class="blob-orb blob-orb-2"></div>
+<div class="blob-orb blob-orb-3"></div>
+<canvas id="fx-canvas"></canvas>
+<div id="mouse-spotlight"></div>
+<div id="cursor-dot"></div>
+<div id="cursor-ring"></div>
+<div id="grain"></div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="avnx-digital.html" class="nav-logo">AV<span>NX</span> Digital</a>
+  <div class="nav-links">
+    <a href="avnx-digital.html">Home</a>
+    <a href="services.html" class="active">Services</a>
+    <a href="about.html">About</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+    <a href="https://wa.me/" class="nav-cta">Chat on WhatsApp</a>
+  </div>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="avnx-digital.html">Home</a>
+  <a href="services.html" class="active">Services</a>
+  <a href="about.html">About</a>
+  <a href="projects.html">Projects</a>
+  <a href="contact.html">Contact</a>
+  <a href="https://wa.me/" class="btn-orange" style="font-size:.9rem;">Chat on WhatsApp</a>
+</div>
+
+<div id="page-content">
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <div class="label" style="justify-content:center;margin-bottom:2rem;">Our Services</div>
+    <h1>Boost Your Brand and<br><span class="accent">Outperform Competitors</span></h1>
+    <p>AVNX Digital specializes in the design and creation of professional websites that concentrate on achieving business objectives. We are experienced in web design, website creation, and hosting that fits your needs.</p>
+  </div>
+</div>
+
+<!-- SERVICES GRID -->
+<section>
+  <div class="container">
+    <div class="section-header centered reveal">
+      <div class="label">What We Offer</div>
+      <h2>Full-Stack Digital Solutions</h2>
+      <p>Every service we offer is designed to move the needle for your business — from first click to final sale.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc-card reveal" style="transition-delay:.1s">
+        <span class="svc-tag">Websites</span>
+        <div class="svc-title">Custom Web Development</div>
+        <div class="svc-subtitle">Tailored solutions built from the ground up</div>
+        <p class="svc-desc">Our team specializes in creating custom solutions built to meet your specific business requirements. We develop websites that are fast, secure, SEO-ready, and built to grow with your business.</p>
+      </div>
+      <div class="svc-card reveal" style="transition-delay:.15s">
+        <span class="svc-tag">CMS</span>
+        <div class="svc-title">Content Management Systems</div>
+        <div class="svc-subtitle">Update your website without technical knowledge</div>
+        <p class="svc-desc">We implement user-friendly CMS solutions that allow you to manage your website content easily. Whether you prefer WordPress, Drupal, or a custom CMS, we build it right.</p>
+      </div>
+      <div class="svc-card reveal" style="transition-delay:.2s">
+        <span class="svc-tag">Digital Marketing</span>
+        <div class="svc-title">Targeted Campaigns That Convert</div>
+        <div class="svc-subtitle">Facebook Ads, Instagram Ads, Lead Generation</div>
+        <p class="svc-desc">Data-driven campaigns designed to reach your ideal customers at exactly the right moment and turn them into paying clients.</p>
+      </div>
+      <div class="svc-card reveal" style="transition-delay:.25s">
+        <span class="svc-tag">Social Media</span>
+        <div class="svc-title">Social Media Management</div>
+        <div class="svc-subtitle">Content, strategy, and community management</div>
+        <p class="svc-desc">Creative, engaging, performance-centric social media campaigns and community management that builds real brand authority. Packages include Social Media Management, Social Media Advertising Campaigns, YouTube Channel Management, TikTok Channel Management.</p>
+      </div>
+      <div class="svc-card reveal" style="transition-delay:.3s">
+        <span class="svc-tag">SEO</span>
+        <div class="svc-title">Boost Online Visibility</div>
+        <div class="svc-subtitle">Organic traffic that compounds over time</div>
+        <p class="svc-desc">Research-driven, performance-focused SEO for visibility, traffic, and sustainable revenue growth that compounds over time. Dominate search results and attract organic leads.</p>
+      </div>
+      <div class="svc-card reveal" style="transition-delay:.35s">
+        <span class="svc-tag">API & Integrations</span>
+        <div class="svc-title">API Integration & Support</div>
+        <div class="svc-subtitle">Connect every tool your business needs</div>
+        <p class="svc-desc">We seamlessly integrate third-party applications and services into your website. From CRM systems and payment gateways to social media platforms. We also provide ongoing maintenance and support to ensure your website remains secure and performing optimally.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FRUSTRATED SECTION -->
+<section class="alt-bg">
+  <div class="container">
+    <div class="reveal">
+      <div class="label">The Problem</div>
+      <h2 class="frustrated-headline">Are You Frustrated by Your Current<br><span>Digital Marketing Agency?</span></h2>
+    </div>
+    <div class="pain-grid">
+      <div class="pain-card reveal" style="transition-delay:.1s">
+        <div class="pain-icon"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><line x1="9" y1="9" x2="15" y2="9"/><line x1="9" y1="13" x2="12" y2="13"/></svg></div>
+        <p>Communicates poorly or is not available when you need them most</p>
+      </div>
+      <div class="pain-card reveal" style="transition-delay:.15s">
+        <div class="pain-icon"><svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div>
+        <p>Lacks a clear and precise strategy that ties directly to your business goals</p>
+      </div>
+      <div class="pain-card reveal" style="transition-delay:.2s">
+        <div class="pain-icon"><svg viewBox="0 0 24 24"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/><line x1="2" y1="20" x2="22" y2="20"/></svg></div>
+        <p>Produces reports with no real insights or data based on misleading metrics</p>
+      </div>
+      <div class="pain-card reveal" style="transition-delay:.25s">
+        <div class="pain-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="5"/><path d="M3 21v-1a9 9 0 0 1 18 0v1"/></svg></div>
+        <p>Working with people who do not understand or respect your brand's identity</p>
+      </div>
+    </div>
+    <div style="margin-top:3rem;" class="reveal">
+      <p style="font-size:1.1rem;color:var(--white);font-weight:600;font-family:var(--font-head);letter-spacing:-.01em;">At AVNX Digital, we do things differently. <span style="background:linear-gradient(135deg,var(--orange),var(--orange-2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">We are your growth partner — not just a vendor.</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing">
+  <div class="container">
+    <div class="section-header centered reveal">
+      <div class="label">Pricing</div>
+      <h2>Transparent Pricing. No Surprises.</h2>
+      <p>Every package is a complete solution. Pick the one that matches where you are right now.</p>
+    </div>
+    <div class="pricing-grid">
+      <div class="pricing-card reveal" style="transition-delay:.1s">
+        <div class="pricing-plan">Starter</div>
+        <div class="pricing-price">Rs 25,000 <span>one-time</span></div>
+        <ul class="pricing-features">
+          <li>5-page professional website</li>
+          <li>Mobile-first responsive design</li>
+          <li>Basic on-page SEO</li>
+          <li>Contact form integration</li>
+          <li>Google Analytics setup</li>
+          <li>1 month post-launch support</li>
+        </ul>
+        <a href="https://wa.me/" class="btn-pricing btn-pricing-outline">Get Started →</a>
+      </div>
+      <div class="pricing-card popular reveal" style="transition-delay:.2s">
+        <div class="popular-badge">Most Popular</div>
+        <div class="pricing-plan" style="margin-top:1rem;">Business</div>
+        <div class="pricing-price">Rs 65,000 <span>one-time</span></div>
+        <ul class="pricing-features">
+          <li>10-page custom website</li>
+          <li>E-commerce (up to 50 products)</li>
+          <li>Full SEO optimization</li>
+          <li>Social media setup</li>
+          <li>Ad campaign setup</li>
+          <li>Google Business Profile</li>
+          <li>3 months support</li>
+          <li>Monthly performance reports</li>
+        </ul>
+        <a href="https://wa.me/" class="btn-pricing btn-pricing-orange">Chat on WhatsApp →</a>
+      </div>
+      <div class="pricing-card reveal" style="transition-delay:.3s">
+        <div class="pricing-plan">Premium</div>
+        <div class="pricing-price">Rs 120,000 <span>one-time</span></div>
+        <ul class="pricing-features">
+          <li>Fully custom website</li>
+          <li>Complete e-commerce solution</li>
+          <li>Full brand identity package</li>
+          <li>SEO + content strategy</li>
+          <li>Managed ad campaigns</li>
+          <li>Social media management</li>
+          <li>Dedicated account manager</li>
+          <li>6 months priority support</li>
+        </ul>
+        <a href="https://wa.me/" class="btn-pricing btn-pricing-outline">Get Started →</a>
+      </div>
+    </div>
+    <p style="text-align:center;margin-top:2rem;font-size:.82rem;color:var(--text);">All prices in Sri Lankan Rupees. <a href="https://wa.me/" style="color:var(--orange);">Contact us</a> for custom packages.</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="alt-bg">
+  <div class="container">
+    <div class="section-header centered reveal">
+      <div class="label">FAQ</div>
+      <h2>Questions We Hear Most</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q">How long does it take to build a website? <span class="faq-icon">+</span></div>
+        <div class="faq-a">Most websites are completed within 7–15 business days, depending on the size and complexity of the project. Starter packages typically take 5–7 business days, while Business and Premium packages generally require 10–15 business days. A precise project timeline will be provided before development begins.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Do I need to provide content and images? <span class="faq-icon">+</span></div>
+        <div class="faq-a">Ideally yes — your own content and photos always perform better. However, if you don't have them, we can write copy for your brand and source high-quality stock images. Business and Premium packages include copywriting as part of the scope.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">How do Facebook and Instagram ads work? <span class="faq-icon">+</span></div>
+        <div class="faq-a">We set up and manage your ad campaigns on Meta's platform. This includes audience research, creative design, ad copy, campaign structure, and ongoing optimization. You pay us for management and pay Meta directly for the ad spend — we recommend a minimum of Rs 15,000–20,000/month in ad budget to see meaningful results.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">When will I see SEO results? <span class="faq-icon">+</span></div>
+        <div class="faq-a">SEO is a long-term investment. Most clients see meaningful movement in rankings within 2–3 months, with strong results at the 4–6 month mark. Competitive industries may take longer. We provide monthly reports so you can track progress every step of the way.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">What if I need changes after launch? <span class="faq-icon">+</span></div>
+        <div class="faq-a">All packages include post-launch support (1–6 months depending on your plan). During that period, minor changes are included. After that, we offer affordable monthly maintenance retainers or charge a simple hourly rate for one-off updates.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Do you work with businesses outside Sri Lanka? <span class="faq-icon">+</span></div>
+        <div class="faq-a">Absolutely. We work with clients across South Asia, the Middle East, and internationally. Our process is fully remote-friendly — we collaborate via WhatsApp, email, and video calls. Payments can be arranged in USD or local currency depending on your location.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="cta-section">
+  <div class="container">
+    <div class="label" style="justify-content:center">Let's Talk</div>
+    <h2>Ready to Dominate<br><span>Your Market Online?</span></h2>
+    <p>Get a free consultation and a custom strategy tailored to your business goals.</p>
+    <div class="cta-btns">
+      <a href="https://wa.me/" class="btn-orange" style="font-size:1rem;padding:1rem 2.5rem;">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.558 4.118 1.531 5.849L.057 23.552a.5.5 0 0 0 .609.61l5.753-1.489A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.892 0-3.663-.5-5.192-1.373l-.37-.217-3.836.993.998-3.762-.24-.386A9.938 9.938 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+        Chat on WhatsApp
+      </a>
+      <a href="contact.html" class="btn-outline" style="font-size:1rem;padding:1rem 2.5rem;">Get in Touch →</a>
+    </div>
+    <div class="trust-pills">
+      <span class="pill">Free Consultation</span>
+      <span class="pill">No Commitment</span>
+      <span class="pill">Fast Turnaround</span>
+      <span class="pill">Premium Quality</span>
+    </div>
+  </div>
+</div>
+
+<script data-page>document.querySelectorAll('.faq-q').forEach(function(q){q.addEventListener('click',function(){var item=q.parentElement;var isOpen=item.classList.contains('open');document.querySelectorAll('.faq-item').forEach(function(i){i.classList.remove('open');});if(!isOpen)item.classList.add('open');});});</script>
+</div><!-- /page-content -->
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="avnx-digital.html" class="logo">AV<span>NX</span> Digital</a>
+        <p>We Build Digital Empires For Ambitious Brands. Premium websites, campaigns, and identities for businesses that refuse to be ordinary.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a href="#" class="social-link" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="#" class="social-link" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col"><h4>Services</h4><ul><li><a href="services.html">Web Development</a></li><li><a href="services.html">Digital Marketing</a></li><li><a href="services.html">SEO Growth</a></li><li><a href="services.html">Social Media</a></li><li><a href="services.html">Branding</a></li></ul></div>
+      <div class="footer-col"><h4>Company</h4><ul><li><a href="about.html">About Us</a></li><li><a href="projects.html">Our Work</a></li><li><a href="services.html">Pricing</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer-col"><h4>Contact</h4><ul><li><a href="https://wa.me/">WhatsApp Us</a></li><li><a href="mailto:hello@avnxdigital.com">hello@avnxdigital.com</a></li><li><a href="#">Sri Lanka</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 <a href="avnx-digital.html">AVNX Digital</a>. All rights reserved.</p>
+      <p style="font-size:.75rem;">Built with obsession. Designed to win.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+const dot=document.getElementById('cursor-dot'),ring=document.getElementById('cursor-ring');
+let mx=0,my=0,rx=0,ry=0;
+document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;dot.style.left=mx+'px';dot.style.top=my+'px';});
+function animateRing(){rx+=(mx-rx)*.12;ry+=(my-ry)*.12;ring.style.left=rx+'px';ring.style.top=ry+'px';requestAnimationFrame(animateRing);}
+animateRing();
+document.querySelectorAll('a,button').forEach(el=>{
+  el.addEventListener('mouseenter',()=>{dot.style.width='14px';dot.style.height='14px';ring.style.width='54px';ring.style.height='54px';ring.style.opacity='0.25';});
+  el.addEventListener('mouseleave',()=>{dot.style.width='8px';dot.style.height='8px';ring.style.width='36px';ring.style.height='36px';ring.style.opacity='0.4';});
+});
+document.addEventListener('mouseleave',()=>{dot.style.opacity='0';ring.style.opacity='0';});
+document.addEventListener('mouseenter',()=>{dot.style.opacity='1';ring.style.opacity='0.4';});
+const hamburger=document.getElementById('hamburger'),mobileMenu=document.getElementById('mobileMenu');
+hamburger.addEventListener('click',()=>{mobileMenu.classList.toggle('open');const spans=hamburger.querySelectorAll('span');if(mobileMenu.classList.contains('open')){spans[0].style.transform='rotate(45deg) translate(5px,5px)';spans[1].style.opacity='0';spans[2].style.transform='rotate(-45deg) translate(5px,-5px)';}else{spans.forEach(s=>{s.style.transform='';s.style.opacity='';})}});
+const navbar=document.getElementById('navbar');
+window.addEventListener('scroll',()=>{if(window.scrollY>50){navbar.style.background='rgba(0,0,0,0.95)';navbar.classList.add('scrolled');}else{navbar.style.background='rgba(0,0,0,0.8)';navbar.classList.remove('scrolled');}});
+(function(){var pc=document.getElementById('page-content');function ri(){var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visible');o.unobserve(e.target);}});},{threshold:0.1});pc.querySelectorAll('.reveal').forEach(function(el){o.observe(el);});}function cr(){var dot=document.getElementById('cursor-dot'),ring=document.getElementById('cursor-ring');document.querySelectorAll('a,button').forEach(function(el){if(el._c)return;el._c=1;el.addEventListener('mouseenter',function(){dot.style.width='14px';dot.style.height='14px';ring.style.width='54px';ring.style.height='54px';ring.style.opacity='0.25';});el.addEventListener('mouseleave',function(){dot.style.width='8px';dot.style.height='8px';ring.style.width='36px';ring.style.height='36px';ring.style.opacity='0.4';});});}function xs(){pc.querySelectorAll('script[data-page]').forEach(function(s){var n=document.createElement('script');n.textContent=s.textContent;document.body.appendChild(n);n.remove();});}function un(url){var fn=url.split('/').pop().split('?')[0];document.querySelectorAll('nav a,.mobile-menu a').forEach(function(a){var ah=(a.getAttribute('href')||'').split('/').pop().split('?')[0];a.classList.toggle('active',ah===fn);});}function go(url){pc.style.transition='opacity .18s ease';pc.style.opacity='0';fetch(url).then(function(r){return r.text();}).then(function(html){var doc=new DOMParser().parseFromString(html,'text/html');var npc=doc.getElementById('page-content');setTimeout(function(){pc.innerHTML=npc?npc.innerHTML:'';document.title=doc.title;history.pushState({url:url},doc.title,url);window.scrollTo(0,0);un(url);xs();ri();cr();bl();requestAnimationFrame(function(){pc.style.opacity='1';});},180);}).catch(function(){location.href=url;});}function bl(){document.querySelectorAll('a[href]').forEach(function(a){if(a._spa)return;a._spa=1;var h=a.getAttribute('href');if(h&&!h.startsWith('#')&&!h.startsWith('http')&&!h.startsWith('mailto')&&!h.startsWith('tel')&&!h.startsWith('wa.')){a.addEventListener('click',function(e){e.preventDefault();go(h);});}});}window.addEventListener('popstate',function(e){if(e.state&&e.state.url)go(e.state.url);});history.replaceState({url:location.href},document.title,location.href);ri();cr();bl();})();
+(function(){
+  var spotlight=document.getElementById('mouse-spotlight');
+  document.addEventListener('mousemove',function(e){spotlight.style.background='radial-gradient(750px circle at '+e.clientX+'px '+e.clientY+'px,rgba(255,92,43,0.09) 0%,rgba(255,92,43,0.04) 30%,transparent 65%)';});
+  document.addEventListener('mouseleave',function(){spotlight.style.background='transparent';});
+  var canvas=document.getElementById('fx-canvas'),ctx=canvas.getContext('2d'),W,H;
+  function resize(){W=window.innerWidth;H=window.innerHeight;canvas.width=W;canvas.height=H;}resize();window.addEventListener('resize',resize);
+  var parts=[];for(var i=0;i<75;i++){parts.push({x:Math.random()*window.innerWidth,y:Math.random()*window.innerHeight,vx:(Math.random()-.5)*.22,vy:-(Math.random()*.45+.08),r:Math.random()*1.7+.4,op:Math.random()*.40+.07,ph:Math.random()*Math.PI*2,glow:Math.random()<.22});}
+  var t=0;
+  function frame(){ctx.clearRect(0,0,W,H);t+=.0055;var LINES=30,spacing=H/LINES,PI2=Math.PI*2;for(var li=0;li<LINES;li++){var yBase=li*spacing,major=(li%6===0),alpha=major?.11:.042;ctx.beginPath();ctx.moveTo(-6,yBase);for(var x=0;x<=W+6;x+=3){var nx=x/W,w=23*Math.sin(nx*PI2*2+li*.53+t*.38)+12*Math.sin(nx*PI2*3.8+li*.94+t*.61)+7*Math.cos(nx*PI2*1.2-li*.28+t*.24)+4*Math.sin(nx*PI2*6.3+li*1.45+t*.14);ctx.lineTo(x,yBase+w);}ctx.strokeStyle='rgba(255,92,43,'+alpha+')';ctx.lineWidth=major?.85:.4;ctx.stroke();}
+  for(var pi=0;pi<parts.length;pi++){var p=parts[pi];p.x+=p.vx;p.y+=p.vy;p.ph+=.022;if(p.y<-10){p.y=H+10;p.x=Math.random()*W;}if(p.x<-10)p.x=W+10;if(p.x>W+10)p.x=-10;var po=p.op*(0.6+0.4*Math.sin(p.ph));if(p.glow){var g=ctx.createRadialGradient(p.x,p.y,0,p.x,p.y,p.r*5);g.addColorStop(0,'rgba(255,92,43,'+(po*.55)+')');g.addColorStop(1,'rgba(255,92,43,0)');ctx.beginPath();ctx.arc(p.x,p.y,p.r*5,0,6.2832);ctx.fillStyle=g;ctx.fill();}ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,6.2832);ctx.fillStyle='rgba(255,92,43,'+po+')';ctx.fill();}requestAnimationFrame(frame);}frame();
+})();
+</script>
+</body>
+</html>
